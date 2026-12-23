@@ -14,15 +14,15 @@
 | :--- | :--- | :--- | :--- |
 | `2.5.0` | `http://127.0.0.1:8119` | 8 across `apparel`, `drinkware`, `wall_art`, `accessories` | 31 collected via `pytest` |
 
-- **Repository**: `https://github.com/1nc0gn30/pod-mockup-forge`
-- **Zoth Studio v2 Dossier**: `https://zoth.nullai.tech/tools/pod-mockup-forge`
+- **Repository**: `https://github.com/NullAITech/pod-mockup-forge`
+- **Zoth Studio v2 Dossier**: `https://zoth.tech/tools/pod-mockup-forge`
 
 ---
 
 ## 30-Second Quickstart
 
 ```bash
-git clone https://github.com/1nc0gn30/pod-mockup-forge.git
+git clone https://github.com/NullAITech/pod-mockup-forge.git
 cd pod-mockup-forge
 pip install -e .
 python3 server.py --port 8119
@@ -106,7 +106,7 @@ Exposed MCP tools:
 5. `mockup_audit_etsy_compliance` — Audit pixel dimensions and file size against Etsy photo standards.
 6. `mockup_add_watermark_protection` — Generate an SVG diagonal watermark overlay grid.
 
-On ZothOS v3.4.0, `pod-mockup-forge` and `pod-mockup-forge-tui` are installed in `/usr/local/bin` and paired with Zoth Studio v2 (`https://zoth.nullai.tech/tools/pod-mockup-forge`):
+On ZothOS v3.4.0, `pod-mockup-forge` and `pod-mockup-forge-tui` are installed in `/usr/local/bin` and paired with Zoth Studio v2 (`https://zoth.tech/tools/pod-mockup-forge`):
 
 ```bash
 ./bin/pod-mockup-forge-tui --help
